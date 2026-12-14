@@ -46,7 +46,6 @@ Hi, I’m **Chidera**, a Graduate Mechanical Engineer based in Ireland, passiona
   ☕ Sponsor My Work
 </a>
 
-
 ---
 
 ## Featured Projects
