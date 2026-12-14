@@ -9,6 +9,7 @@ import CaseStudy from "./pages/CaseStudy.jsx";
 
 import { projects } from "./assets/data.js"
 
+
 function App() {
 
   return (
