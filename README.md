@@ -38,6 +38,7 @@
 
 
 
+
 # Nathan
 
 Hi, I’m **Chidera**, a Graduate Mechanical Engineer based in Ireland, passionate about CyberSecurity, AI-driven automation, Cloud Computing, Design and Full-stack Development. Welcome to my GitHub profile; here you’ll find a curated selection of projects that showcase my technical expertise and problem-solving focus.
