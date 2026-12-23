@@ -72,7 +72,7 @@ const ProjectCard = ({ project, openModal }) => {
           <motion.img 
             src={firstMedia.url} 
             alt={project.name}
-            className="w-full h-fit bg-gray-200 border border-gray-300 aspect-video object-cover flex items-center justify-center" 
+            className="w-full h-fit bg-gray-200 border border-gray-300 aspect-video object-cover object-top flex items-center justify-center" 
             loading="lazy"
             draggable="false"
             // whileHover={{ scale: 1.05 }}

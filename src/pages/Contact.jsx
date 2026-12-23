@@ -7,7 +7,7 @@ const Contact = () => {
   const [loading, setLoading] = useState(false);
 
   // Correct way to access env variable in Vite
-  const formENDPOINT = import.meta.env.VITE_FORMSPREE_ENDPOINT;
+  // const formENDPOINT = import.meta.env.VITE_FORMSPREE_ENDPOINT;
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -35,23 +35,32 @@ const Contact = () => {
     
     try {
       // Validate endpoint exists
-      if (!formENDPOINT) {
-        throw new Error("Form endpoint not configured");
-      }
+      // if (!formENDPOINT) {
+      //   throw new Error("Form endpoint not configured");
+      // }
 
-      const response = await fetch(formENDPOINT, {
-        method: "POST",
+      // const response = await fetch(formENDPOINT, {
+      //   method: "POST",
+      //   headers: {
+      //     "Accept": "application/json",
+      //     "Content-Type": "application/json"
+      //   },
+      //   body: JSON.stringify({
+      //     ...data,
+      //     _subject: `New Message from ${data.name}`,
+      //     _replyto: data.email,
+      //     // Add timestamp for tracking
+      //     _date: new Date().toISOString(),
+      //   })
+      // });
+
+      // In handleSubmit, change fetch to:
+      const response = await fetch('/.netlify/functions/contact', {
+        method: 'POST',
         headers: {
-          "Accept": "application/json",
-          "Content-Type": "application/json"
+          'Content-Type': 'application/json',
         },
-        body: JSON.stringify({
-          ...data,
-          _subject: `New Message from ${data.name}`,
-          _replyto: data.email,
-          // Add timestamp for tracking
-          _date: new Date().toISOString(),
-        })
+        body: JSON.stringify(data), // data already contains name, email, message, honeypot
       });
 
       const result = await response.json();
@@ -67,7 +76,8 @@ const Contact = () => {
         }, 5000);
       } else {
         // Log error details for debugging
-        console.error("Formspree error:", result);
+        // console.error("Formspree error:", result);
+        console.error("Contact function error:", result);
         throw new Error(result.error || "Form submission failed");
       }
       
@@ -151,7 +161,7 @@ const Contact = () => {
 
             <textarea
               name="message"
-              placeholder='Drop Some Pickup Lines Here..'
+              placeholder='Drop Your Pickup Lines Here..'
               rows={6}
               required
               disabled={loading}

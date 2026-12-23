@@ -25,7 +25,7 @@ const MediaItem = ({ item, onClick }) => {
           src={error ? loadingImg : item.url}
           alt=""
           draggable="false"
-          className="w-full h-fit aspect-video object-cover"
+          className="w-full h-fit aspect-video object-cover object-top"
           onLoad={() => setLoaded(true)}
           onError={() => {
             setError(true);
@@ -242,27 +242,28 @@ const ProjectModal = ({ modalOpened, project, setModalOpened }) => {
                   variants={contentVariants}
                   initial="hidden"
                   animate="visible"
-                  className='grid grid-cols-2 md:grid-cols-4 items-start gap-4 md:gap-2.5'
+                  className='grid grid-cols-1 md:grid-cols-2 items-start gap-4 md:gap-2.5'
                 >
-                  <motion.div variants={itemVariants} className='w-full col-span-2 md:col-span-1'>
-                    <h2 className='w-full text-2xl md:text-4xl font-black leading-tight tracking-tighter line-clamp-2 uppercase mb-2'>
+                  <motion.div variants={itemVariants} className='w-full col-span-1'>
+                    <h2 className='w-full text-4xl md:text-7xl font-black leading-tight tracking-tighter line-clamp-2 uppercase mb-2'>
                       {project.name}
                     </h2>
+                    <p className='whitespace-pre-line text-base font-normal'>{project.description}</p>
                     {project.link && (
-                      <Link to={project?.link} target="_blank" className='py-2 px-3 flex items-center gap-1 w-fit text-white hover:gap-2 transition-all duration-300 bg-primary'> 
+                      <Link to={project?.link} target="_blank" className='group mt-4 py-2 px-3 flex items-center gap-1 w-fit text-white hover:gap-2 transition-all duration-300 bg-primary'> 
                         Live Preview 
-                        <ArrowUpRight size={16} className='text-white' /> 
+                        <ArrowUpRight size={16} className='text-white group-hover:rotate-45 transition' /> 
                       </Link>
                     )}
                   </motion.div>
 
-                  <motion.div variants={itemVariants} className='col-span-2'>
+                  {/* <motion.div variants={itemVariants} className='col-span-2'>
                     <p className='whitespace-pre-line text-base font-normal'>{project.description}</p>
-                  </motion.div>
+                  </motion.div> */}
 
-                  <motion.div variants={itemVariants} className='w-full col-span-2 md:col-span-1 text-dark/80 space-y-2 text-sm border-t border-dark/20 pt-4 md:pt-0 md:border-0'>
+                  <motion.div variants={itemVariants} className='w-full col-span-1 text-dark/80 space-y-2 text-sm border-t border-dark/20 pt-4 md:pt-0 md:border-0'>
                     {project?.role && (
-                      <motion.p variants={itemVariants} className='flex items-center gap-1'>
+                      <motion.p variants={itemVariants} className='flex items-start gap-1'>
                         <b className="font-semibold"> ROLE: </b>
                         <span> {project.role} </span>
                       </motion.p>
@@ -275,20 +276,32 @@ const ProjectModal = ({ modalOpened, project, setModalOpened }) => {
                       <b className="font-semibold"> DATE: </b>
                       <span> {project.year} </span>
                     </motion.p>
-                    <motion.p variants={itemVariants} className='w-full flex items-center flex-wrap gap-1.5'>
+                    <motion.p variants={itemVariants} className='w-full flex items-center flex-wrap gap-2'>
                       <b className="font-semibold"> STACK: </b>
                       {project.stack?.map((item, index) => (
-                        <span key={index}> {item} • </span>
+                        <span key={index} className="bg-gray-200 py-px px-2 rounded-full border border-dark/10 text-xs"> {item} 
+                        {/* • */}
+                        </span>
                       ))}
                     </motion.p>
                   </motion.div>
                 </motion.div>
+                
+
+                {/* <hr className="flex w-full h-px border-t border-dark/20 my-4" /> */}
+{/* 
+                <motion.div>
+                  <motion.h2 className="text-7xl font-extrabold">
+                    Case Study:
+                  </motion.h2>
+
+                </motion.div> */}
 
                 <motion.div 
                   variants={contentVariants}
                   initial="hidden"
                   animate="visible"
-                  className="grid grid-cols-2 md:grid-cols-4 gap-2 mt-10"
+                  className="grid grid-cols-2 md:grid-cols-4 gap-2 mt-4 md:mt-10"
                 >
                   {project.media.map((item, index) => (
                     <motion.div

@@ -49,9 +49,10 @@ const Hero = () => {
         transition={{ duration: 0.5 }}
         className="font-medium text-xl md:text-[34px] leading-tight tracking-tight"
       >
-        Hello! I'm Nathan.
+        {/* Hello! I'm Nathan. */}
+        Independent Designer, Developer,
         <br/>
-        Independent Designer & Developer.
+        Creator, Engineer, Artist, and Entreprenuer.
       </motion.h1>
 
       <div className='mt-6 flex items-center justify-between gap-2 flex-wrap py-2 bg-[whitesmoke] sticky top-0 z-20'>
