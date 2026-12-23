@@ -1,5 +1,5 @@
 <!-- <h1 align="center">Hi, I'm Nathan</h1>
-<h3 align="center">A Freelance Full-Stack Dev.</h3>
+<h3 align="center">A Freelance Full-Stack Developer.</h3>
 
 <p align="center"> <a href="https://twitter.com/deraolisah" target="blank"><img src="https://img.shields.io/twitter/follow/deraolisah?logo=twitter&style=for-the-badge" alt="deraolisah" /></a> </p>
 
