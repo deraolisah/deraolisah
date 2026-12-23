@@ -52,7 +52,7 @@ const Hero = () => {
         {/* Hello! I'm Nathan. */}
         Independent Designer, Developer,
         <br/>
-        Creator, Engineer, Artist, and Entreprenuer.
+        Creator, Engineer, Artist, and Entrepreneur.
       </motion.h1>
 
       <div className='mt-6 flex items-center justify-between gap-2 flex-wrap py-2 bg-[whitesmoke] sticky top-0 z-20'>

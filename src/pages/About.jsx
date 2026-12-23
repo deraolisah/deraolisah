@@ -20,7 +20,7 @@ const About = () => {
               <h2 className="text-lg md:text-xl mb-4 md:mb-6 font-bold"> About Me </h2>
 
               <p className="mb-6">
-                I’m a multi-disciplinary <strong className='font-semibold'>Designer, Developer, Engineer, Artist, and Entreprenuer</strong> with over <strong className='font-semibold'>5 years of experience</strong> crafting meaningful digital experiences and visual artefacts.
+                I’m a multi-disciplinary <strong className='font-semibold'>Designer, Developer, Engineer, Artist, and Entrepreneur</strong> with over <strong className='font-semibold'>5 years of experience</strong> crafting meaningful digital experiences and visual artefacts.
               </p>
 
               <p className="mb-6">
