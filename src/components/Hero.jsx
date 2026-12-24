@@ -50,9 +50,7 @@ const Hero = () => {
         className="font-medium text-xl md:text-[34px] leading-tight tracking-tight"
       >
         {/* Hello! I'm Nathan. */}
-        Independent Designer, Developer,
-        <br/>
-        Creator, Engineer, Artist, and Entrepreneur.
+        Independent Designer, Developer, <br /> <span className='hidden md:inline'>Creator,</span> Engineer, Artist, and Entrepreneur.
       </motion.h1>
 
       <div className='mt-6 flex items-center justify-between gap-2 flex-wrap py-2 bg-[whitesmoke] sticky top-0 z-20'>
