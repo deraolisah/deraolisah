@@ -71,7 +71,7 @@ export const projects = [
       { type: "", url: "" },
       { type: "", url: "" },
     ],
-    description: "An event ticketing platform that makes it easy for event organizers to create, manage, and sell tickets for their events. \n\n While giving attendees a simple and secure way to purchase tickets online.",
+    description: "An event ticketing platform that makes it easy for event organizers to create, manage, and sell tickets for their events... \n\n While giving attendees a simple and secure way to purchase tickets online.",
     role: "Co-founder, Chief Technology Officer",
     stack: [ "React.js", "React Native", "Nodejs", "Express", "MongoDB", "TailwindCSS", "Paystack", "Figma" ],
   },
@@ -92,6 +92,7 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "A dispatch company website.",
+    role: "",
     stack: [ "React.js", "TailwindCSS", "TypeScript" ],
   },
   { 
@@ -112,6 +113,7 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "An E-commerce Website for a medium-scaled retail business based in Port-Harcourt. \n\nThe site features departmental sections for different product categories, allowing users to easily browse and add items to their cart, proceed to checkout, integrate with Paystack for secure payments, track their orders, create accounts, access an admin dashboard, utilize WhatsApp for order fallback, and participate in a loyalty points system.",
+    role: "",
     stack: [ "React.js", "TailwindCSS", "GSAP", "Paystack" ],
   },
   { 
@@ -131,6 +133,7 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "A Catering Website for a food business based in Awka. \n\nThe site features various meals to Add To Cart, Checkout, Paystack Integration, Order Tracking, Account Creation, Admin Dashboard, WhatsApp Order fallback, and a Loyalty-Points System.",
+    role: "",
     stack: [ "React.js", "TailwindCSS", "GSAP", "Paystack" ],
   },
   { 
@@ -150,6 +153,7 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "A Dynamic Web Platform for Meco Club, a UK-based Record Label managing multiple signed Artists.  \n\nThe site features artist profiles, music release showcases, event promotion modules, and a store for purchasing branded merch.",
+    role: "",
     stack: [ "React.js", "TailwindCSS", "GSAP" ],
   },
   { 
@@ -169,12 +173,13 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "A Modern Real Estate Web App that allows users to explore properties in various cities. \n\nIt features advanced search and filters, detailed property listings with video tours, inspection booking system, user accounts + admin dashboard, and real-time availability updates.",
+    role: "",
     stack: [ "React.js", "TailwindCSS", "GSAP", "Nodejs", "MongoDB"],
   },
   { 
     id: 7, 
     name: "Delight Weds Fredrick", 
-    year: "2024", 
+    year: "2023", 
     category: "Web", 
     link: "https://delight-weds-fredrick.netlify.app/",
     media: [
@@ -188,6 +193,7 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "A beautifully designed wedding website for Delight and Fredrick, featuring event details, RSVP functionality, and a gallery to share their special moments with friends and family. \n\nBuilt to ensure a seamless and engaging wedding ceremony." ,
+    role: "",
     stack: [ "HTML", "CSS", "JavaScript", "WhatsApp API" ],
   },
   { 
@@ -207,6 +213,7 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "Certified Maritime Vessel Brokerage, uptime machinery, electrical and emergency system survey.",
+    role: "",
     stack: [ "Figma", "ReactJs", "TailwindCSS" ],
   },
   { 
@@ -247,6 +254,7 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "",
+    role: "",
     stack: [ "" ],
   },
   { 
@@ -265,6 +273,7 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "Designed a series of eye‑catching event flyers that balance bold typography with vibrant color palettes. Each flyer was tailored to the theme of the event — from music concerts to community gatherings — ensuring instant attention and clear communication of key details.",
+    role: "",
     stack: [ "Photoshop", "Illustrator", "Corel Draw"],
   },
   { 
@@ -284,6 +293,7 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "Corty Maxwell is a personal portfolio website showcasing the work and achievements of Corty Maxwell. \n\nCreated with React.js and GraphQL, it features a dynamic artist gallery, blog section, and contact form to engage visitors and potential clients.",
+    role: "",
     stack: [ "ReactJs", "SASS" ],
   },
   // { 
@@ -303,6 +313,7 @@ export const projects = [
   //     { type: "", url: "" },
   //   ],
   //   description: "Marvel Consulting is a professional services website offering business consulting and strategic planning solutions. \n\nDeveloped with Next.js and Tailwind CSS, it features service overviews, case studies, and a contact form to facilitate client engagement.",
+  //   role: "",
   //   stack: [ "" ],
   // },
   { 
@@ -322,6 +333,7 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "A website for Swizz; an England based lifestyle influencer and business man.",
+    role: "",
     stack: [ "HTML", "CSS", "JavaScript", "GSAP" ], 
   },
   { 
@@ -341,6 +353,7 @@ export const projects = [
       { type: "video", url: "" },
     ],
     description: "Developed branded social media templates and flyers for corporate clients, focusing on professionalism and consistency. The designs incorporated brand colors, logos, and messaging to strengthen recognition and maintain a cohesive digital presence.",
+    role: "",
     stack: [ "Illustrator", "Canva", "Figma" ],
   },
   // { 
@@ -360,6 +373,7 @@ export const projects = [
   //     { type: "", url: "" },
   //   ],
   //   description: "",
+  //   role: "",
   //   stack: [ "" ],
   // },
   // { 
@@ -379,7 +393,8 @@ export const projects = [
   //     { type: "", url: "" },
   //   ],
   //   description: "A Non Government Organization based in Zimbabwe, that supports and provide for the girl child. They operate nation-wide. This is their project catalogue.",
-  //   stack: [ "HTML", "CSS", "JavaScript", "Figma" ],
+  //   role: "",
+  // stack: [ "HTML", "CSS", "JavaScript", "Figma" ],
   // },
   { 
     id: 15, 
@@ -398,6 +413,7 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "",
+    role: "",
     stack: [ "" ],
   },
   {
@@ -416,6 +432,7 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "",
+    role: "",
     stack: [ "Photoshop", "Figma", "Corel Draw" ],
   },
   {
@@ -436,6 +453,7 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "A modern e-commerce solution powered by AI to deliver personalized shopping, seamless transactions, and smarter customer experiences. \n\nBuilt with React.js, TypeScript, and Firebase for speed, scalability, and intelligence.",
+    role: "",
     stack: [ "ReactJs", "TailwindCSS", "OpenAI" ],
   },
   {
@@ -455,6 +473,7 @@ export const projects = [
       { type: "", url: "" },
     ],
     description: "Produced dynamic ad creatives optimized for Instagram and Facebook campaigns. The visuals combined bold headlines, product imagery, and call-to-action elements to maximize click-through rates and audience engagement.",
+    role: "",
     stack: [ "Photoshop", "Figma", "Canva" ],
   }
 ];
