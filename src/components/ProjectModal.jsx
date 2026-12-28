@@ -54,7 +54,7 @@ const Lightbox = ({ items, index, onClose, onNext, onPrev }) => {
   return (
     <motion.div
       initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
-      className="fixed inset-0 z-[300] bg-black/95 backdrop-blur-lg flex items-center justify-center"
+      className="fixed inset-0 z-300 bg-black/95 backdrop-blur-lg flex items-center justify-center"
       onClick={onClose}
     >
       <button
@@ -203,7 +203,7 @@ const CaseStudy = ({ cs }) => {
             {cs.results.map((r, i) => (
               <div
                 key={i}
-                className="border border-dark/10 p-5 bg-gray-50 flex flex-col justify-between min-h-[120px]"
+                className="border border-dark/10 p-5 bg-gray-50 flex flex-col justify-between min-h-30"
               >
                 <p className="text-2xl md:text-3xl font-black tracking-tight leading-none">
                   {r.metric}
@@ -265,7 +265,7 @@ const ProjectModal = ({ modalOpened, project, setModalOpened }) => {
           <motion.div
             key="backdrop"
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[100] bg-light"
+            className="fixed inset-0 z-100 bg-light"
             role="dialog" aria-modal="true" aria-labelledby="project-title"
           >
             <motion.div
