@@ -22,13 +22,13 @@ const Hero = () => {
     setModalOpened(true);
   }
 
-  useEffect(() => {
-    if (modalOpened) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = 'auto';
-    }
-  }, [modalOpened]);
+  // useEffect(() => {
+  //   if (modalOpened) {
+  //     document.body.style.overflow = 'hidden';
+  //   } else {
+  //     document.body.style.overflow = 'auto';
+  //   }
+  // }, [modalOpened]);
 
   // Animation variants
   const containerVariants = {

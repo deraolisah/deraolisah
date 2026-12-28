@@ -46,7 +46,7 @@ const ProjectList = ({ project, openModal }) => {
             <img 
               src={firstMedia.url} 
               alt={project.name}
-              className="w-full h-full object-cover aspect-video"
+              className="w-full h-full object-cover object-top aspect-video"
               onError={(e) => {
                 e.currentTarget.src = loadingImg;
               }}
