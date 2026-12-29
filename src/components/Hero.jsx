@@ -22,6 +22,7 @@ const Hero = () => {
     setModalOpened(true);
   }
 
+
   // useEffect(() => {
   //   if (modalOpened) {
   //     document.body.style.overflow = 'hidden';
