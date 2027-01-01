@@ -23,6 +23,7 @@ const Hero = () => {
   }
 
 
+  
   // useEffect(() => {
   //   if (modalOpened) {
   //     document.body.style.overflow = 'hidden';
